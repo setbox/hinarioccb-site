@@ -80,13 +80,18 @@ function gtag(){dataLayer.push(arguments);}
     document.head.appendChild(script);
     gtag('js', new Date());
     gtag('config', ANALYTICS);
+    (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zq1y3jy6sg");
   }
 
   function apagarCookiesDaMedicao() {
     var dominio = location.hostname.replace(/^www\./, '');
     document.cookie.split('; ').forEach(function (par) {
       var nome = par.split('=')[0];
-      if (!/^_ga/.test(nome)) return;
+      if (!/^(_ga|_cl)/.test(nome)) return;
       document.cookie = nome + '=; Max-Age=0; Path=/';
       document.cookie = nome + '=; Max-Age=0; Path=/; Domain=' + dominio;
     });
@@ -136,7 +141,7 @@ function gtag(){dataLayer.push(arguments);}
 <section id="aviso-cookies" class="aviso-cookies" aria-labelledby="aviso-cookies-titulo" hidden>
   <div class="aviso-cookies-texto">
     <h2 id="aviso-cookies-titulo">Cookies neste site</h2>
-    <p>Usamos o Google Analytics para saber quais páginas ajudam e anúncios do Google AdSense para manter o site no ar. Medição e anúncios personalizados só com a sua permissão. <a href="{{ "privacidade/" | relURL }}">Política de Privacidade</a></p>
+    <p>Usamos o Google Analytics e o Microsoft Clarity para saber quais páginas ajudam e como o site é usado, e anúncios do Google AdSense para manter o site no ar. Medição e anúncios personalizados só com a sua permissão. <a href="{{ "privacidade/" | relURL }}">Política de Privacidade</a></p>
   </div>
   <div class="aviso-cookies-botoes">
     <button type="button" class="botao botao-contorno" data-consentimento="recusar">Recusar</button>
@@ -160,7 +165,7 @@ function gtag(){dataLayer.push(arguments);}
       <input type="checkbox" role="switch" id="consentimento-essenciais" checked disabled>
     </li>
     <li class="player-tela">
-      <label for="consentimento-medicao"><strong>Medição</strong><span>Google Analytics: páginas vistas e origem da visita, sem nome nem e-mail.</span></label>
+      <label for="consentimento-medicao"><strong>Medição</strong><span>Google Analytics e Microsoft Clarity: páginas vistas, origem da visita, cliques e rolagem, sem nome nem e-mail.</span></label>
       <input type="checkbox" role="switch" id="consentimento-medicao" data-consentimento-medicao>
     </li>
     <li class="player-tela">

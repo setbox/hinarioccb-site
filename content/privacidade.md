@@ -2,7 +2,7 @@
 title: Política de Privacidade
 description: O que o HinárioCCB.net guarda, o que não guarda, quem mais participa e o que você pode exigir.
 layout: texto
-date: 2026-11-12
+date: 2026-12-08
 ---
 
 ## Quem somos
@@ -35,7 +35,7 @@ Quando você abre um hino, ou usa “Baixar os hinos” na página [Usar sem int
 
 ## Sua escolha sobre cookies
 
-Na primeira visita, um aviso pergunta o que você permite: a medição do Google Analytics e os anúncios personalizados do Google AdSense. Você pode aceitar tudo, recusar tudo ou escolher cada um. Até você escolher, e sempre que recusar, o Google Analytics nem é carregado e os anúncios do Google AdSense continuam aparecendo, só que sem personalização. A escolha fica guardada no seu navegador. Para mudar de ideia, use “Preferências de cookies” no rodapé de qualquer página.
+Na primeira visita, um aviso pergunta o que você permite: a medição do Google Analytics e do Microsoft Clarity e os anúncios personalizados do Google AdSense. Você pode aceitar tudo, recusar tudo ou escolher cada um. Até você escolher, e sempre que recusar, o Google Analytics e o Microsoft Clarity nem são carregados e os anúncios do Google AdSense continuam aparecendo, só que sem personalização. A escolha fica guardada no seu navegador. Para mudar de ideia, use “Preferências de cookies” no rodapé de qualquer página.
 
 ## Cookies e publicidade
 
@@ -50,6 +50,8 @@ Consulte também as [práticas de privacidade do Google em sites e apps parceiro
 ## Medição de audiência
 
 Usamos o Google Analytics para saber quantas pessoas visitam o site e quais hinos são mais procurados. Com a sua permissão, ele grava cookies no navegador e coleta dados de uso, incluindo o endereço IP. Você também pode impedir essa coleta em qualquer site com o [complemento de desativação do Google Analytics](https://tools.google.com/dlpage/gaoptout).
+
+Com a mesma permissão, usamos o Microsoft Clarity para ver como as páginas são usadas: cliques, rolagem e movimento do cursor, com textos digitados e conteúdo sensível mascarados. Ele também grava cookies no navegador.
 
 ## Base legal e seus direitos (LGPD)
 
